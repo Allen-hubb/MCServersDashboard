@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-02-12T12:05:02Z",
+  "players": [
+    {
+      "name": "Kewwwwwww",
+      "uuid": "bf12e331-c8eb-4208-baff-10916c001422",
+      "play_time_ticks": 1765868,
+      "play_time_hours": 24.53,
+      "last_login": "2026-02-01 11:58:59",
+      "last_logout": "2026-02-01 13:03:25",
+      "sessions_count": 25
+    },
+    {
+      "name": "AAstra_a",
+      "uuid": "85dd2728-a5d1-4a69-8ef6-defc2863e0c1",
+      "play_time_ticks": 240004,
+      "play_time_hours": 3.33,
+      "last_login": "2026-01-27 21:31:07",
+      "last_logout": "2026-01-27 22:41:13",
+      "sessions_count": 10
+    },
+    {
+      "name": "O_G_TESK",
+      "uuid": "28bccf59-9930-4021-8b42-2206572cc65c",
+      "play_time_ticks": 158231,
+      "play_time_hours": 2.2,
+      "last_login": "2026-01-30 14:00:45",
+      "last_logout": "2026-01-30 14:07:56",
+      "sessions_count": 5
+    },
+    {
+      "name": "Irvin1125",
+      "uuid": "9f4ac1e2-2011-47c8-a781-dce050dc23ec",
+      "play_time_ticks": 144128,
+      "play_time_hours": 2.0,
+      "last_login": "2026-01-28 00:48:29",
+      "last_logout": "2026-01-28 01:38:17",
+      "sessions_count": 4
+    },
+    {
+      "name": "maom1n9527",
+      "uuid": "8a559a7c-ecc8-4831-b636-81ee0f516b46",
+      "play_time_ticks": 60614,
+      "play_time_hours": 0.84,
+      "last_login": "2026-01-25 22:01:34",
+      "last_logout": "2026-01-25 22:23:04",
+      "sessions_count": 3
+    }
+  ]
+}

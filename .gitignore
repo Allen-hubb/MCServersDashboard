@@ -1,0 +1,13 @@
+# Runtime output
+web/mcdata/*.json
+!web/mcdata/.gitkeep
+
+# Logs / caches
+*.log
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
